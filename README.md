@@ -1,8 +1,8 @@
 # dotfiles
 
 [![PyPI version](https://badge.fury.io/py/dotfiles-installer.svg)](https://pypi.org/project/dotfiles-installer/)
-[![CI](https://github.com/riceriley59/dotfiles/actions/workflows/ci.yaml/badge.svg)](https://github.com/riceriley59/dotfiles/actions/workflows/ci.yaml)
-[![Coverage Status](https://coveralls.io/repos/github/riceriley59/dotfiles/badge.svg?branch=main)](https://coveralls.io/github/riceriley59/dotfiles?branch=main)
+[![CI](https://github.com/rice-riley/dotfiles/actions/workflows/ci.yaml/badge.svg)](https://github.com/rice-riley/dotfiles/actions/workflows/ci.yaml)
+[![Coverage Status](https://coveralls.io/repos/github/rice-riley/dotfiles/badge.svg?branch=main)](https://coveralls.io/github/rice-riley/dotfiles?branch=main)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 A CLI tool to install dotfiles configurations from YAML. Includes personal configs for Neovim, Tmux, Zsh, Ghostty, Kitty, i3, and Polybar.
@@ -24,7 +24,7 @@ dotfiles configs/linux.yaml
 ### From Source
 
 ```bash
-git clone https://github.com/riceriley59/dotfiles.git
+git clone https://github.com/rice-riley/dotfiles.git
 cd dotfiles
 pip install -e .
 
