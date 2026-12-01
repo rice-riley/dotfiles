@@ -23,7 +23,7 @@ Contributions are welcome for:
 
 ```bash
 # Clone and install
-git clone https://github.com/riceriley59/dotfiles.git
+git clone https://github.com/rice-riley/dotfiles.git
 cd dotfiles
 pip install -e ".[dev]"
 

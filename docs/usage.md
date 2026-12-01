@@ -4,7 +4,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/riceriley59/dotfiles.git
+git clone https://github.com/rice-riley/dotfiles.git
 cd dotfiles
 
 # Install the CLI tool
